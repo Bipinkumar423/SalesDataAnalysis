@@ -37,5 +37,7 @@ Product Analytics: Category-level sales, profit margins, and discount impact
 👨‍💻 Author
 Bipin Kumar
 B.Tech (CSE/AIML) | Aspiring Data Scientist | Passionate about Analytics & AI
+
+
 📧 Email: bipinkumar12022003@gmail.com
 
